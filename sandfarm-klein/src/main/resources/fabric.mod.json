@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "sandfarm",
+  "version": "1.0.0",
+  "name": "Sand Farm",
+  "environment": "client",
+  "entrypoints": { "client": ["de.sandfarm.SandFarm"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.1", "fabric-api": "*" }
+}
